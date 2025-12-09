@@ -1,0 +1,14 @@
+{
+    "PROJECT_ID": "your-gcp-project-id",
+    "DATASET_ID": "your-bigquery-dataset-id",
+    "GA4_TABLE_PREFIX": "events_",
+    "MODEL_NAME": "ga4_recommendation_model",
+    "USER_ITEM_TABLE": "user_item_interactions",
+    "RECOMMENDATIONS_TABLE": "user_recommendations",
+    "SERVICE_ACCOUNT_FILE": "path/to/your/service-account-key.json",
+    "MIN_INTERACTIONS_PER_USER": 2,
+    "MIN_INTERACTIONS_PER_ITEM": 2,
+    "DATE_RANGE_DAYS": 90,
+    "TOP_N_RECOMMENDATIONS": 10
+}
+
